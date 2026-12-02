@@ -26,11 +26,7 @@ Sift scans live job listings across **5 platforms**, scores every opportunity **
 
 ## 🎥 Watch the Demo
 
-<p align="center">
-  <a href="https://youtu.be">
-    <img src="https://youtube.com" alt="Sift Demo Video" width="600" />
-  </a>
-</p>
+[![Sift Demo Video](https://img.youtube.com/vi/-cVdP0Ggsb0/maxresdefault.jpg)](https://youtu.be/-cVdP0Ggsb0?si=fF_aYhlONGQzZ4f-)
 
 ---
 
